@@ -1,0 +1,16 @@
+﻿target:
+  # 目标应用在 AT-SPI 里的名字（先用 README 里的探测脚本查）
+  app_name: "YourApp"
+
+  # 关心的容器（AT-SPI 里 role=embedded 且名字匹配的节点）
+  # 例：会话列表、消息列表、通知列表
+  containers:
+    - "会话列表"
+    - "消息列表"
+
+  # 频道总线（留空自动探测 /at-spi/bus_）
+  accessibility_bus: ""
+
+logging:
+  level: INFO
+
