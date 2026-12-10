@@ -134,7 +134,7 @@ Python 输出中文到管道会成乱码，脚本里一律 `sys.stdout.reconfigu
 ## 相关
 
 - [UI Automation 文档](https://learn.microsoft.com/windows/win32/winauto/entry-uiauto-win32)
-- [atspi-watcher（Linux 版）](../README.md)
+- [Linux 版（atspi-watcher）](../linux/README.md)
 - [uiautomation（Python 绑定）](https://github.com/yinkaisheng/Python-UIAutomation-for-Windows)
 
 ## 许可
